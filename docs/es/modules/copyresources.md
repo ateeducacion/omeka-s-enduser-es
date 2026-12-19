@@ -4,7 +4,7 @@ El [módulo «Copiar recursos»](https://omeka.org/s/modules/CopyResources){targ
 
 Una vez activado en la sección [Módulos](https://omeka.org/s/docs/user-manual/modules/){target=_blank} del panel de administración, «Copiar recursos» inserta un botón «copiar» en la interfaz de varias páginas del panel de administración, incluyendo la vista del recurso, la tabla de sitios, la tabla de páginas de cada sitio y las tablas de elementos y conjuntos de elementos. 
 
-![La tabla de páginas del panel de administración, en la que se muestran los botones «Copiar» junto a cada página de la tabla. El panel lateral derecho está abierto en la página «Bienvenida», mostrando un menú desplegable «Visibilidad» encima del botón «Confirmar copia».](modulesfiles/copyResources_pages.png)
+![La tabla de páginas del panel de administración, en la que se muestran los botones «Copiar» junto a cada página de la tabla. El panel lateral derecho está abierto en la página «Bienvenida» y muestra un menú desplegable «Visibilidad» encima del botón «Confirmar copia».](modulesfiles/copyResources_pages.png)
 
 Los elementos y los conjuntos de elementos recibirán un nuevo identificador único, pero se duplicarán todos sus campos de metadatos, incluidos los datos capturados por los módulos, como los datos de geolocalización en Mapping. Los elementos duplicados se añadirán a los mismos conjuntos de elementos que los originales; los recursos duplicados se añadirán a los mismos sitios que los originales. Sin embargo, los elementos duplicados no tendrán ningún archivo multimedia copiado junto con ellos.
 
@@ -38,15 +38,15 @@ Si utilizas los siguientes módulos, te recomendamos que actualices a las versio
 - [Scripto](scripto/index.md) versión 1.5
 - [Compartir](sharing.md) versión 1.5.
 
-Otros módulos cuyos datos pueden ser copiados por «Copiar recursos», como «Navegación por metadatos», no tienen dependencias. 
+Otros módulos cuyos datos pueden ser copiados por Copy Resources, como la búsqueda por metadatos, no tienen dependencias. 
 
 ## Copia de recursos
 
-![La tabla de elementos en el panel de administración, que muestra botones de «copiar» junto a cada elemento de la tabla y un mensaje de confirmación en el panel lateral derecho.](modulesfiles/copyResources_items.png)
+![La tabla de elementos en el panel de administración, que muestra botones de «copiar» junto a cada elemento de la tabla y una ventana de confirmación en el panel lateral derecho.](modulesfiles/copyResources_items.png)
 
 Al copiar un elemento o un conjunto de elementos, el botón «copiar» aparece a la izquierda del botón «editar» (icono del lápiz) en cada fila de la tabla de recursos. Los elementos y los conjuntos de elementos se pueden copiar manualmente, de uno en uno (no de forma masiva). 
 
-Al hacer clic en el botón «Copiar», aparecerá una ventana de confirmación en el panel lateral derecho. Esta ventana de confirmación te permitirá establecer la visibilidad del recurso duplicado; las opciones son «Igual que el original», «Privado» o «Público». 
+Al hacer clic en el botón «Copiar», aparecerá una ventana de confirmación en el panel lateral derecho. Esta ventana de confirmación te permitirá configurar la visibilidad del recurso duplicado; las opciones son «Igual que el original», «Privado» o «Público». 
 
 !!! Nota
   Los elementos se copiarán sin sus archivos multimedia, con el fin de limitar la carga de procesamiento del servidor y el uso de espacio. Si necesitas copiar los archivos multimedia de un elemento, utiliza el módulo [Omeka S Item Importer](ositemimporter.md), que permite copiar elementos junto con sus archivos multimedia. Introduce la API de tu propia instalación para acceder a los elementos existentes. Recuerda que los archivos multimedia solo existen asociados a un único elemento; no puedes «añadir» archivos multimedia existentes a un segundo elemento.
@@ -64,9 +64,9 @@ También puedes copiar recursos al visualizarlos individualmente: aparecerá un 
 
 ### Páginas
 
-Las páginas se pueden copiar desde la tabla de páginas de cada sitio o desde la interfaz de edición de cada página. 
+Las páginas se pueden copiar desde la tabla de páginas de cada sitio o desde la interfaz de edición de cada página individual. 
 
-![La tabla de páginas, con un botón «Copiar» en cada fila, y la ventana de confirmación abierta en el panel de la derecha.](modulesfiles/copyResources_pages.png)
+![La tabla de páginas, con un botón «Copiar» en cada fila, y la ventana de confirmación abierta en el panel lateral derecho.](modulesfiles/copyResources_pages.png)
 
 Al hacer clic en el botón «Copiar», aparecerá una ventana de confirmación en el panel de la derecha. Esta ventana de confirmación te permitirá establecer la visibilidad del recurso duplicado; las opciones son «Igual que el original», «Privado» o «Público». 
 
@@ -78,7 +78,7 @@ Todos los bloques de la página deberían copiarse, incluidos los bloques introd
 
 Este módulo no añade las páginas recién copiadas a la navegación del sitio; las páginas duplicadas deberán añadirse manualmente. 
 
-No se puede utilizar este módulo para copiar una página de un sitio a otro.
+No puedes utilizar este módulo para copiar una página de un sitio a otro.
 
 ### Sitios
 
@@ -92,7 +92,7 @@ El módulo duplicará todas las páginas, todas las entradas de navegación, tod
 
 Al copiar un sitio, las páginas conservarán sus slugs únicos; el sitio en sí tendrá el slug del sitio original con «-1» añadido al final. A continuación, puedes cambiar el nombre y el slug del sitio en su configuración. 
 
-![La página de vista del sitio, tras haber copiado correctamente un sitio.](modulesfiles/copyResources_sitesCopied.png)
+![La página de vista del sitio, después de que se haya copiado correctamente un sitio.](modulesfiles/copyResources_sitesCopied.png)
 
 En los casos en que otros módulos introduzcan datos específicos del sitio (como «Metadata Browse», «Sharing», «Data Visualization», «Collecting», «Faceted Browse», «Item Carousel Block», etc.), esta información se copiará, [siempre que el módulo correspondiente se haya actualizado donde sea aplicable (véase la sección «Requisitos» más arriba)](#requirements). 
 

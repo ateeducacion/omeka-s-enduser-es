@@ -10,7 +10,7 @@ Hay un campo de búsqueda cerca de la parte superior del menú de la izquierda, 
 
 ![Opción de búsqueda en la barra lateral azul.](files/search1.png)
 
-Por defecto, esta búsqueda se aplica a los elementos de tu instalación. Sin embargo, puedes utilizar los tres puntos para abrir un menú y cambiar el tipo de recurso que se busca, seleccionando entre «Elementos», «Conjuntos de elementos» o «Multimedia».
+Por defecto, esta búsqueda se aplica a los elementos de tu instalación. Sin embargo, puedes utilizar los tres puntos suspensivos para abrir un menú y cambiar el tipo de recurso que se busca, seleccionando entre Elementos, Conjuntos de elementos o Archivos multimedia.
 
 ![Primer plano de las opciones de búsqueda, en el que se muestra el menú desplegado de los tres puntos con las opciones de selección: «Elementos», «Conjuntos de elementos» o «Multimedia».](files/search2.png)
 
@@ -37,15 +37,15 @@ La búsqueda avanzada se abre en una nueva página y cuenta con las siguientes o
     - no tiene valores,
     - tiene tipo de datos, o
     - no tiene tipo de datos.
-	- Introduce el valor que deseas que tenga la propiedad. Para encontrar el ID de un recurso, ve al recurso y mira la URL en la barra de direcciones de tu navegador. Los números al final de la URL son el ID del recurso.
+	- Introduce el valor que deseas que tenga la propiedad. Para encontrar el ID de un recurso, ve al recurso y fíjate en la URL que aparece en la barra de direcciones de tu navegador. Los números al final de la URL son el ID del recurso.
 - **Búsqueda por clase**: selecciona una clase del menú desplegable.
-- **Búsqueda por plantilla**: selecciona una plantilla de recurso del menú desplegable. Las plantillas se ordenan por propietario y, a continuación, alfabéticamente. 
-- **Búsqueda por conjunto de elementos**: selecciona si los resultados deseados se incluyen o se excluyen del conjunto de elementos indicado. Elige un conjunto de elementos del menú desplegable o escribe el texto que desees buscar. Puedes añadir varios parámetros; estos restringirán la búsqueda (es decir, mostrarán todos los elementos que no estén en el conjunto X Y que tampoco estén en el conjunto Y; todos los elementos que estén en el conjunto X Y que también estén en el conjunto Y; todos los elementos que estén en el conjunto X Y que tampoco estén en el conjunto Y).
+- **Búsqueda por plantilla**: selecciona una plantilla de recurso en el menú desplegable. Las plantillas están ordenadas por propietario y, a continuación, alfabéticamente. 
+- **Búsqueda por conjunto de elementos**: selecciona si los resultados deseados se incluyen o se excluyen del conjunto de elementos indicado. Elige un conjunto de elementos en el menú desplegable o escribe el texto que desees buscar. Puede añadir varios parámetros; estos limitarán la búsqueda (es decir, mostrarán todos los elementos que no estén en el conjunto X Y que tampoco estén en el conjunto Y; todos los elementos que estén en el conjunto X Y que también estén en el conjunto Y; todos los elementos que estén en el conjunto X Y que tampoco estén en el conjunto Y).
 - **Búsqueda por sitio**: selecciona un sitio del menú desplegable de sitios de la instalación. Ten en cuenta que solo puedes buscar elementos de un sitio a la vez.
 - **Búsqueda por presencia de medios**: selecciona si los resultados contienen medios o no.
 - **Búsqueda por propietario**: selecciona un usuario de un menú desplegable con los usuarios de la instalación.
 - **Búsqueda por visibilidad**: selecciona si los resultados son elementos públicos o privados.
-- **Búsqueda por ID**: introduce un valor de identificador de elemento específico o una lista de identificadores separados por comas (por ejemplo, «1, 5, 9, 12, 43, 44, 45»). Solo funciona para coincidencias exactas, no con comodines ni rangos.
+- **Búsqueda por ID**: introduce un valor de identificador de elemento específico, o una lista de identificadores separados por comas (por ejemplo, «1, 5, 9, 12, 43, 44, 45»). Solo funciona para coincidencias exactas, no con comodines ni rangos.
 
 ![Página de opciones avanzadas de búsqueda de elementos.](files/search_advanced2.png)
 
@@ -74,7 +74,7 @@ La búsqueda avanzada se carga en una nueva página y ofrece las siguientes opci
 
 ### Búsqueda avanzada de conjuntos de elementos
 
-Solo se puede acceder a la búsqueda avanzada de conjuntos de elementos en la página [Conjuntos de elementos](content/item-sets.md), a través del enlace «Búsqueda avanzada» situado encima de la tabla de conjuntos de elementos.
+Solo se puede acceder a la búsqueda avanzada de conjuntos de elementos en la página [Conjuntos de elementos](content/item-sets.md), desde el enlace «Búsqueda avanzada» situado encima de la tabla de conjuntos de elementos.
 
 ![Botón de búsqueda avanzada señalado con una flecha roja.](files/search_advancedis1.png)
 
@@ -104,9 +104,9 @@ Esta barra de búsqueda funciona como una búsqueda de texto completo en todo el
 ![Resultados de búsqueda para «Cassandra» que muestran una página y tres elementos](files/search_public2.png)
 
 ### Búsqueda avanzada de elementos
-Los visitantes del sitio pueden acceder a una búsqueda avanzada de elementos desde la página «Explorar elementos», si dicha página está disponible. Hay un enlace a «Búsqueda avanzada» situado entre la paginación y las opciones de ordenación, en la parte superior de la tabla de exploración de elementos.
+Los visitantes del sitio pueden acceder a una búsqueda avanzada de elementos desde la página «Explorar elementos», si dicha página está disponible. Hay un enlace a «Búsqueda avanzada» entre la paginación y las opciones de ordenación, en la parte superior de la tabla de exploración de elementos.
 
-Puedes controlar la configuración de la búsqueda avanzada para cada sitio individualmente, desde la [pestaña «Configuración del sitio»](sites/site_settings.md#search). Esto incluirá los campos de búsqueda avanzada introducidos por los módulos.
+Puedes controlar la configuración de la búsqueda avanzada para cada sitio web individualmente, desde la [pestaña «Configuración del sitio»](sites/site_settings.md#search). Esto incluye los campos de búsqueda avanzada introducidos por los módulos.
 
 ![La página «Elementos» del sitio de Jane Austen, con una flecha azul que señala el enlace a la búsqueda avanzada](files/search_publicitems1.png)
 
@@ -114,14 +114,14 @@ Al hacer clic en él, se carga una nueva página con cuatro opciones de búsqued
 
 - **Ordenar**
 - **Búsqueda de texto completo**: realiza una búsqueda de texto completo en todo el texto de cada elemento del sitio.
-- **Buscar por valor**
-  - Ten en cuenta que, si has [configurado el sitio](sites/site_settings.md#search) para restringir la búsqueda a las plantillas, solo se mostrarán las propiedades utilizadas por dichas plantillas.
+- **Búsqueda por valor**
+  - Ten en cuenta que, si tienes el [sitio configurado](sites/site_settings.md#search) para restringir la búsqueda a las plantillas, solo se mostrarán las propiedades utilizadas por dichas plantillas.
 - **Buscar por clase**
 - **Buscar por conjunto de elementos**: los resultados mostrarán los elementos que se encuentran dentro de uno o varios de los conjuntos que hayas seleccionado.
 - **Buscar por presencia en medios**
 - **Buscar por ID**.
 
-Este es el formulario de búsqueda avanzada predeterminado en dos temas: «Thanks, Roy» y «The Daily»:
+A continuación se muestra el formulario de búsqueda avanzada predeterminado en dos temas: «Thanks, Roy» y «The Daily»:
 
 ![Campos de búsqueda avanzada de elementos tal y como se describen](files/search_publicitems2.png)
 
@@ -142,7 +142,7 @@ Al hacer clic en el enlace de búsqueda avanzada se carga una nueva página con 
 - **Búsqueda por clase**
 - **Búsqueda por ID**.
 
-![Opciones de búsqueda avanzada de conjuntos de elementos tal y como se describe](files/search_publicitemsets2.png)
+![Opciones de búsqueda avanzada del conjunto de elementos tal y como se describe](files/search_publicitemsets2.png)
 
 ### Personalizar el estilo de las vistas públicas
 
@@ -158,6 +158,6 @@ La forma predeterminada en que se ordenan la mayoría de los recursos es por el 
 
 Cuando se realiza una búsqueda de texto completo, los resultados se muestran por relevancia, en orden descendente (los resultados más relevantes aparecen primero). 
 
-«Ascendente» significa de la A a la Z por orden alfabético para los campos de texto; de más antiguo a más reciente para los campos con formato de fecha, como «Creado» (es decir, la fecha y hora internas de creación del elemento) y «Modificado» (la fecha y hora de la última modificación del elemento); y de menor a mayor para los números, como los identificadores. Ten en cuenta que algunos campos (como «Fecha de Dublin Core») pueden tener formato de texto para incluir información como «circa» y se ordenarán alfabéticamente en lugar de como números (como «1800-01-01») o fechas. Es posible que estés utilizando módulos como [Tipos de datos numéricos](modules/numericdatatypes.md) que pueden modificar esta configuración.
+«Ascendente» significa de la A a la Z en orden alfabético para los campos de texto; de más antiguo a más reciente para los campos con formato de fecha, como «Creado» (es decir, la fecha y hora internas de creación del elemento) y «Modificado» (la fecha y hora de la última modificación del elemento); y de menor a mayor para los números, como los identificadores. Ten en cuenta que algunos campos (como «Fecha de Dublin Core») pueden tener formato de texto para incluir información como «circa» y se ordenarán alfabéticamente en lugar de como números (como «1800-01-01») o fechas. Es posible que estés utilizando módulos como [Tipos de datos numéricos](modules/numericdatatypes.md) que pueden modificar esta configuración.
 
 Tanto en orden ascendente como descendente, los campos vacíos aparecerán al final.

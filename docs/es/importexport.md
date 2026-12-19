@@ -1,6 +1,6 @@
 # Importación y exportación
 
-Existen numerosos métodos para importar a un sitio de Omeka S o exportar desde él. Es posible que los módulos de terceros añadan más funcionalidades; aquí solo documentamos los métodos respaldados por el equipo de Omeka. 
+Existen numerosos métodos para importar a un sitio de Omeka S o exportar desde él. Es posible que los módulos de terceros añadan más funcionalidades; aquí solo documentamos los métodos compatibles con el equipo de Omeka. 
 
 ## Conectarse a otro sitio de Omeka
 
@@ -8,9 +8,9 @@ Existen numerosos métodos para importar a un sitio de Omeka S o exportar desde 
 
 Puedes utilizar el [módulo Omeka Classic Importer](modules/omekaCimporter.md) para importar elementos y colecciones desde un sitio Classic. Este módulo solo importa elementos y sus metadatos (incluidas las etiquetas), archivos adjuntos y colecciones (como conjuntos de elementos). No importará el contenido de «Simple Page» ni el de «Exhibit Builder».
 
-Si se han instalado complementos o módulos equivalentes tanto en el sitio de origen como en el de destino, Omeka Classic Importer puede importar metadatos específicos de los módulos. Por ejemplo, los datos de geolocalización proporcionados por el módulo «Mapping» en S y el complemento «Geolocation» en Classic se importarán automáticamente; los elementos [Texto de PDF](https://omeka.org/classic/plugins/PdfText/){target=_blank} se pueden importar y asignar a campos [Texto extraído](https://omeka.org/s/modules/ExtractText/){target=_blank}.
+Si se han instalado complementos o módulos equivalentes tanto en el sitio de origen como en el de destino, Omeka Classic Importer puede importar metadatos específicos de los módulos. Por ejemplo, los datos de geolocalización proporcionados por el módulo «Mapping» en S y el complemento «Geolocation» en Classic se importarán automáticamente; los elementos [Texto PDF](https://omeka.org/classic/plugins/PdfText/){target=_blank} se pueden importar y asignar a campos [Texto extraído](https://omeka.org/s/modules/ExtractText/){target=_blank}.
 
-Actualmente no es posible exportar directamente desde un sitio de Omeka S a un sitio de Classic. Consulte a continuación las opciones para exportar e importar mediante hoja de cálculo. 
+Actualmente no es posible exportar directamente desde un sitio de Omeka S a un sitio de Classic. Consulta a continuación las opciones para exportar e importar mediante hoja de cálculo. 
 
 ### Importación de S a S
 
@@ -24,7 +24,7 @@ Puedes utilizar el [módulo Omeka S Item Importer](modules/ositemimporter.md) pa
 
 [Puedes compartir un vocabulario personalizado entre instalaciones de Omeka S exportándolo e importándolo.](https://omeka.org/s/docs/user-manual/modules/customvocab/#manage-custom-vocabs)
 
-### Importar materiales de muestra para aprender y probar
+### Importar materiales de muestra para aprender y realizar pruebas
 
 El [módulo «Datos de demostración»](modules/demodata.md) incluye 800 elementos de muestra y 700 archivos multimedia con licencia abierta o de dominio público. Puedes importar un conjunto de datos pequeño o grande para experimentar con el modelo de datos de Omeka y crear tus sitios y funciones, o bien utilizarlo con fines educativos para el personal y los estudiantes. Funciona mejor cuando los módulos «Tipos de datos numéricos» y «Asignación» están activos. Los elementos importados se pueden eliminar fácilmente. Recuerda mantener privados los recursos y tus sitios de práctica. 
 
@@ -49,7 +49,7 @@ Omeka S también dispone de módulos para importar recursos desde:
 
 Omeka S puede aceptar datos en cualquier formato de hoja de cálculo (tabular), ya sea un archivo CSV, un archivo de Excel o un ODS. Utiliza el [módulo de importación CSV](modules/csvimport.md) para añadir elementos, conjuntos de elementos, archivos multimedia y usuarios a tu sitio de Omeka S desde una hoja de cálculo. Esto incluye datos exportados desde muchas bases de datos y plataformas diferentes. 
 
-En primer lugar, comprueba si existe un conector o un módulo de importación para la plataforma desde la que deseas exportar. Omeka S dispone de módulos para Zotero, Zenodo, Fedora, DSpace, CKAN, Dataverse e Invenio. Si no existe un módulo específico, exporta los datos desde tu plataforma de origen a una hoja de cálculo. Es posible que sea necesario modificar o depurar los datos antes de importarlos a Omeka S. 
+En primer lugar, comprueba si existe un módulo conector o de importación para la plataforma desde la que deseas exportar. Omeka S dispone de módulos para Zotero, Zenodo, Fedora, DSpace, CKAN, Dataverse e Invenio. Si no existe un módulo específico, exporta los datos desde tu plataforma de origen a una hoja de cálculo. Es posible que sea necesario modificar o depurar los datos antes de importarlos a Omeka S. 
 
 ### Exportar a una hoja de cálculo
 
@@ -71,7 +71,7 @@ Es probable que los usuarios de Linux ya tengan Python instalado, y los paquetes
 
 #### Exportación
 
-En una terminal, dentro de la carpeta donde se encuentra `omeka-s-csv.py` en tu sistema, ejecuta el script:
+En un terminal, dentro de la carpeta donde se encuentra `omeka-s-csv.py` en tu sistema, ejecuta el script:
 
 ```
 python3 omeka-s-csv.py
@@ -85,7 +85,7 @@ A continuación, se te pedirá una clave de API. Las claves son necesarias para 
 
 Por último, aparecerá un mensaje pidiéndote que introduzcas un «separador», un carácter que se utilizará para separar varios datos dentro de una misma celda CSV. Es importante que el separador elegido sea un carácter que no aparezca en los datos reales. La opción predeterminada es el carácter «barra vertical» (`|`), que suele ser una opción segura. Para utilizar esa opción predeterminada, pulsa «Intro»; de lo contrario, escribe el carácter separador que desees utilizar en su lugar.
 
-A continuación, se ejecutará el script y mostrará un mensaje indicando su progreso. Los resultados exportados se guardarán en archivos dentro de la misma carpeta que el archivo `omeka-s-csv.py`: `items.csv`, `item_sets.csv` y `media.csv`.
+A continuación, el script se ejecutará y mostrará un mensaje indicando su progreso. Los resultados exportados se guardarán en archivos dentro de la misma carpeta que el archivo `omeka-s-csv.py`: `items.csv`, `item_sets.csv` y `media.csv`.
 
 ### Acceder a los datos mediante la API
 
@@ -107,7 +107,7 @@ Consulta la documentación del módulo «Formatos de salida» para obtener más 
 
 ### Exportar una versión simplificada de tu sitio
 
-El [módulo Static Site Export](modules/staticsiteexport.md) creará una versión simplificada y no dinámica de tu sitio público que se puede publicar en otro lugar, o utilizar como copia de seguridad o archivo. 
+El [módulo «Static Site Export»](modules/staticsiteexport.md) creará una versión simplificada y no dinámica de tu sitio público que podrá publicarse en otro lugar o utilizarse como copia de seguridad o archivo. 
 
 Este sitio no contará con funciones de búsqueda dinámicas ni con bloques de página y URL basados en consultas de búsqueda, y muchas funciones basadas en módulos no funcionarán. Hasta ahora, hemos desarrollado la exportación para que incluya datos de mapeo y mapas. Visualmente, el sitio exportado utilizará el tema «predeterminado» de Omeka S. Tu sitio «aplanado» se puede reconstruir y compartir en línea utilizando Hugo. Para obtener más información, consulta la página del módulo «Exportación de sitio estático» de este manual de usuario. 
 

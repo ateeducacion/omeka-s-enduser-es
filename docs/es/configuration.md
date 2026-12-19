@@ -2,7 +2,7 @@
 
 A continuación se enumeran las opciones más solicitadas, que se pueden configurar en el archivo `local.config.php`, ubicado en el directorio `/config`. 
 
-Para obtener una lista completa de las claves de configuración disponibles, consulta la [página de la documentación para desarrolladores sobre ajustes de configuración](https://omeka.org/s/docs/developer/configuration/){target=_blank}. 
+Para obtener una lista completa de las claves de configuración disponibles, consulta la [página de documentación para desarrolladores sobre ajustes de configuración](https://omeka.org/s/docs/developer/configuration/){target=_blank}. 
 
 ## Ajustes de contraseña
 Puedes modificar los requisitos de las contraseñas de los usuarios. Las opciones incluyen la longitud mínima, el número de letras mayúsculas y minúsculas, y la configuración de los símbolos permitidos.
@@ -55,7 +55,7 @@ alias para `Omeka\File\Thumbnailer`:
     ],
 ```
 
-El generador de miniaturas predeterminado es `Omeka\File\Thumbnailer\ImageMagick`. También están disponibles `Omeka\File\Thumbnailer\Imagick` (que utiliza la extensión PHP `imagick`) y `Omeka\File\Thumbnailer\Gd` (que utiliza la extensión PHP `gd`, de uso generalizado).
+El generador de miniaturas predeterminado es `Omeka\File\Thumbnailer\ImageMagick`. También están disponibles `Omeka\File\Thumbnailer\Imagick` (que utiliza la extensión PHP `imagick`) y `Omeka\File\Thumbnailer\Gd` (que utiliza la extensión PHP `gd`, de uso común).
 
 También puedes configurar el generador de miniaturas como `Omeka\File\Thumbnailer\NoThumbnail`, lo que impedirá que tu instalación de Omeka S genere miniaturas. 
 
@@ -74,17 +74,17 @@ Puedes utilizar la [página «Información del sistema»](admin-dashboard.md#sys
 
 	`No se ha podido crear el servicio con el nombre «Omeka\Cli». Motivo: No están disponibles ni «proc_open()» ni «exec()».`
 
-  En este caso, ImageMagick no funcionará, pero sí lo harán Imagick y GD.
+  En este caso, ImageMagick no funcionará, pero Imagick y GD sí lo harán.
 
 ## Ruta de PHP
 
-Omeka S utiliza tareas en segundo plano para algunas operaciones de larga duración que se realizan sobre muchos elementos o que, por cualquier otro motivo, pueden tardar mucho tiempo. Omeka S utiliza la CLI de PHP (interfaz de línea de comandos) para ejecutar estas tareas, es decir, el comando `php`. Una ruta de PHP no válida puede causar diversos problemas en tu instalación de Omeka. 
+Omeka S utiliza tareas en segundo plano para algunas operaciones de larga duración que se aplican a muchos elementos o que, por cualquier otro motivo, pueden tardar mucho tiempo en completarse. Omeka S utiliza la CLI de PHP (interfaz de línea de comandos) para ejecutar estas tareas, es decir, el comando `php`. Una ruta de PHP no válida puede causar diversos problemas en tu instalación de Omeka. 
 
 Omeka 4.0 y versiones posteriores requieren la versión 7.4 o posterior de PHP.
 
-Por defecto, Omeka S intentará detectar automáticamente la ruta a la CLI de PHP en el servidor, pero en algunos servidores esta detección no funciona, o hay varios comandos `php` diferentes entre los que elegir. 
+Por defecto, Omeka S intentará detectar automáticamente la ruta a la CLI de PHP en el servidor, pero en algunos servidores esta detección no funciona, o bien hay varios comandos `php` diferentes entre los que elegir. 
 
-Utiliza la [página de información del sistema](admin-dashboard.md#system-information) para comprobar que tu instalación ha identificado la ruta correcta a PHP. Si aparece un error al hacer clic en el botón, esto puede indicar que debes configurar los ajustes manualmente.
+Utiliza la [página de información del sistema](admin-dashboard.md#system-information) para comprobar que tu instalación ha identificado la ruta correcta a PHP. Si aparece un error al hacer clic en el botón, esto puede indicar que es necesario configurar los ajustes manualmente.
 
 ![Los botones de «Información del sistema» para obtener la ruta de PHP y la versión de ImageMagick.](files/systeminfo_buttons.png)
 
@@ -112,7 +112,7 @@ Si has descargado el archivo para editarlo, asegúrate de volver a subir la vers
 
 La clave `mail` se puede utilizar para configurar cómo Omeka S envía correos electrónicos. Omeka envía correos electrónicos a los [usuarios al registrarse](admin/users.md#create-a-user) y cuando restablecen sus contraseñas; los módulos pueden añadir otras funciones de correo electrónico, como la [confirmación de envíos](modules/collecting.md). 
 
-Por defecto, se utiliza [sendmail](https://en.wikipedia.org/wiki/Sendmail){target=_blank}, donde el servidor se encarga de tener configurado y preparado el envío de correo. Sendmail no suele requerir ninguna configuración por parte de Omeka S. Otra opción para algunos servidores es configurar una conexión SMTP directa para el envío de correo. 
+Por defecto, se utiliza [sendmail](https://en.wikipedia.org/wiki/Sendmail){target=_blank}, donde el servidor se encarga de configurar y poner en marcha el envío de correo. Sendmail no suele requerir ninguna configuración por parte de Omeka S. Otra opción para algunos servidores es configurar una conexión SMTP directa para el envío de correo. 
 
 Un ejemplo de configuración, que debe añadirse al final del archivo `local.config.php`, tendría un aspecto similar al siguiente:
 
@@ -124,7 +124,7 @@ Un ejemplo de configuración, que debe añadirse al final del archivo `local.con
  'name' => 'localhost',
  'host' => '127.0.0.1',
                 'port' => 25, // 465 para «ssl» y 587 para «tls»
- 'connection_class' => 'smtp', // «plain», «login» o «crammd5»
+ 'connection_class' => 'smtp', // 'plain', 'login' o 'crammd5'
                 'configuración_de_conexión' => [
  'nombre_de_usuario' => null,
  'contraseña' => null,
@@ -136,7 +136,7 @@ Un ejemplo de configuración, que debe añadirse al final del archivo `local.con
     ],
 ```
 
-Consulta la [documentación de lamas-mail](https://docs.laminas.dev/laminas-mail/transport/smtp-options/){target=_blank} para obtener más aclaraciones.
+Consulta la [documentación de lamas-mail](https://docs.laminas.dev/laminas-mail/transport/smtp-options/){target=_blank} para obtener más información.
 
 Algunas configuraciones de correo solo permiten enviar mensajes con un encabezado «From» que utilice una dirección específica y autorizada. Para garantizar que todo el correo saliente utilice una dirección «From» específica, puedes utilizar `default_message_options`:
 

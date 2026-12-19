@@ -1,20 +1,19 @@
 # Instalación
 
 ## Requisitos del sistema
-Para instalar Omeka S (última versión 4.2), necesitarás un servidor que ejecute lo siguiente:
+Para instalar Omeka S (última versión 4.3), necesitarás un servidor que ejecute lo siguiente:
 
 - Linux
-- Apache (con [AllowOverride](https://httpd.apache.org/docs/2.4/mod/core.html#allowoverride){target=_blank} configurado en «All» y [mod_rewrite](http://httpd.apache.org/docs/current/mod/mod_rewrite.html) habilitado)
+- Apache (con [AllowOverride](https://httpd.apache.org/docs/2.4/mod/core.html#allowoverride){target=_blank} configurado en «All» y [mod_rewrite](http://httpd.apache.org/docs/current/mod/mod_rewrite.html){target=_blank} habilitado)
 - MySQL, versión mínima 5.7.9 **o** MariaDB, versión mínima 10.2.6
-- PHP, versión mínima 8.1, con las siguientes extensiones instaladas:
-  - [PDO](https://www.php.net/manual/en/book.pdo.php){target=_blank}
+- PHP, versión mínima 8.2, con las siguientes extensiones instaladas:
+	- [PDO](https://www.php.net/manual/en/book.pdo.php){target=_blank}
   - [pdo_mysql](http://php.net/manual/en/ref.pdo-mysql.php){target=_blank}
 	- [mbstring](https://www.php.net/manual/en/book.mbstring.php){target=_blank}, y
   - [xml](https://www.php.net/manual/en/book.xml.php){target=_blank}. 
-- **PHP 8.4 no es compatible con Omeka S 4.1 ni versiones anteriores**, pero sí lo es a partir de Omeka S 4.2 y versiones posteriores. 
 - Opcional, para crear miniaturas: una de las siguientes opciones:
   - ImageMagick, versión mínima 6.7.5
-	- la extensión `imagick` de PHP, o
+  - la extensión `imagick` de PHP, o
   - la extensión `gd` de PHP.
 
 [Imagick e ImageMagick](https://www.imagemagick.org){target=_blank} son la misma biblioteca y pueden crear miniaturas para más de 200 formatos. [GD](https://secure.php.net/manual/en/book.image.php){target=_blank} es una biblioteca gráfica básica que se instala por defecto con PHP. Solo puede crear miniaturas para formatos de imagen comunes (jpeg, gif, png). Para obtener más información, consulta la [página de configuración](configuration.md#thumbnails).
@@ -24,10 +23,10 @@ Para instalar Omeka S (última versión 4.2), necesitarás un servidor que ejecu
 ### Instalación desde la descarga
 
 !!! nota
-  Antes de instalar Omeka S, debes crear una base de datos MySQL y un usuario. Omeka S debe tener una base de datos dedicada; no puedes utilizar un prefijo para una base de datos utilizada por otro sistema o por una instalación de Omeka S o Classic. Para obtener más información sobre cómo crear una base de datos y un usuario, consulta la documentación de soporte de tu proveedor de alojamiento o habla con tu administrador del sistema.
+  Antes de instalar Omeka S, debes crear una base de datos MySQL y un usuario. Omeka S debe tener una base de datos dedicada; no puedes utilizar un prefijo para una base de datos utilizada por otro sistema o por una instalación de Omeka S o Classic. Para obtener más información sobre cómo crear una base de datos y un usuario, consulta la documentación de soporte de tu proveedor de alojamiento o habla con tu administrador de sistemas.
 
 1. [Descarga la última versión desde la página de versiones](https://omeka.org/s/download/){target=_blank}.
-1. Descomprime el archivo ZIP descargado en tu ordenador.
+1. Descomprime el archivo zip descargado en tu ordenador.
 1. Dentro del directorio, abre el archivo `config/database.ini` y añade tu nombre de usuario de MySQL, contraseña, nombre de la base de datos y nombre del servidor. El usuario y la base de datos deben haberse creado antes de este paso.
 1. Sube todo este directorio a tu servidor, en la carpeta que elijas. Por ejemplo, si tu servidor es `https://yourwebsite.org/`, quizá quieras instalar Omeka S en una carpeta situada en `https://yourwebsite.org/myomekas/`. Asegúrate de que contiene tu archivo `database.ini` actualizado (no subas el archivo zip original que descargaste).
 1. Asegúrate de que Apache tenga permisos de escritura en el directorio `files/` del servidor.
@@ -41,16 +40,16 @@ A continuación, en tu navegador web, accede a la página de administración de 
 
 ### Instalación con un solo clic
 
-Los proveedores de alojamiento que utilizan [Softaculous](https://softaculous.com/){target=_blank} e [Installatron](https://installatron.com/){target=_blank} deberían ofrecer la instalación con un solo clic de Omeka Classic y Omeka S. Consulta sus bases de datos de aplicaciones:
+Las empresas de alojamiento que utilizan [Softaculous](https://softaculous.com/){target=_blank} e [Installatron](https://installatron.com/){target=_blank} deberían ofrecer una instalación con un solo clic de Omeka Classic y Omeka S. Consulta sus catálogos de aplicaciones:
 
 - [Omeka Classic](https://www.softaculous.com/softaculous/apps/educational/Omeka){target=_blank} y [Omeka S](https://www.softaculous.com/softaculous/apps/others/Omeka_S){target=_blank} en Softaculous
 - [Omeka Classic](https://installatron.com/omeka?locale=en){target=_blank} y [Omeka S](https://installatron.com/omekas?locale=en){target=_blank} en Installatron.
 
-El proceso de instalación con un solo clic a través de Softaculous te permite crear una base de datos y un usuario al mismo tiempo, y edita por ti el archivo `config/database.ini`.
+El proceso de instalación con un solo clic a través de Softaculous te permite crear una base de datos y un usuario al mismo tiempo, y edita el archivo `config/database.ini` por ti.
 
 Entre las sugerencias de alojamiento de nuestros usuarios se incluyen:
 
--   [Reclaim Hosting](https://reclaimhosting.com/){target=_blank}: ofrece [instalaciones de Omeka S](https://support.reclaimhosting.com/hc/en-us/sections/204007617-Omeka){target=_blank} mediante Installatron, con algunos pasos adicionales (entre ellos, [configurar manualmente la ruta de PHP](#test-and-set-the-php-path))
+-   [Reclaim Hosting](https://reclaimhosting.com/){target=_blank}: ofrece [instalaciones de Omeka S](https://support.reclaimhosting.com/hc/en-us/sections/204007617-Omeka){target=_blank} mediante Installatron, con algunos pasos (entre ellos, [configurar manualmente la ruta de PHP](#test-and-set-the-php-path))
 -   [Dotblock](http://www.dotblock.com){target=_blank} - utiliza Softaculous
 -   [HostGator](http://hostgator.com){target=_blank} - utiliza Softaculous
 -   [TMD Hosting](https://www.tmdhosting.com){target=_blank}: utiliza Softaculous
@@ -78,17 +77,17 @@ En la sección **Configuración**, introduce:
 - La **zona horaria** de la instalación (selecciona una opción del menú desplegable)
 - Selecciona una **configuración regional** para el idioma del panel de administración de la instalación.
 
-![Sección «Configuración» con los campos descritos](files/installOmekaS2.png)
+![Sección de configuración con los campos descritos](files/installOmekaS2.png)
 
 Puedes modificar estos ajustes en cualquier momento en la sección [Configuración](admin/settings.md) de tu [panel de administración](admin-dashboard.md).
 
 ### Probar y configurar la ruta de PHP
 
-Omeka S utiliza tareas en segundo plano para algunas operaciones de larga duración que se realizan sobre muchos elementos o que, por cualquier otro motivo, pueden tardar mucho tiempo. Omeka S utiliza la CLI de PHP (interfaz de línea de comandos) para ejecutar estas tareas, concretamente el comando `php`. Una ruta de PHP incorrecta puede provocar diversos problemas en tu instalación de Omeka Classic. 
+Omeka S utiliza tareas en segundo plano para algunas operaciones de larga duración que se realizan sobre muchos elementos o que, por cualquier otro motivo, pueden tardar mucho tiempo. Omeka S utiliza la CLI de PHP (interfaz de línea de comandos) para ejecutar estas tareas, es decir, el comando `php`. Una ruta de PHP no válida puede causar diversos problemas en tu instalación de Omeka Classic. 
 
 Por defecto, Omeka S intentará detectar automáticamente la ruta a la CLI de PHP en el servidor, pero en algunos servidores esta detección no funciona, o bien hay varios comandos `php` diferentes entre los que elegir. 
 
-Si [utilizas Reclaim Hosting](#one-click-installation), tendrás que configurar manualmente la ruta de PHP durante la instalación. Consulta [sus instrucciones aquí](https://support.reclaimhosting.com/hc/en-us/articles/1500005620481#omeka-s){target=_blank}.
+Si estás [utilizando Reclaim Hosting](#one-click-installation), tendrás que configurar manualmente la ruta de PHP durante la instalación. Consulta [sus instrucciones aquí](https://support.reclaimhosting.com/hc/en-us/articles/1500005620481#omeka-s){target=_blank}.
 
 Utiliza la [página de información del sistema](admin-dashboard.md#system-information) para comprobar que tu instalación ha identificado la ruta correcta de PHP. Si aparece un error al hacer clic en el botón, eso puede indicar que necesitas configurar los ajustes manualmente. 
 
@@ -98,10 +97,10 @@ Consulta [Opciones de configuración](configuration.md) para obtener informació
 
 ### Trabajar con tu instalación
 
-Una vez que hayas configurado correctamente todos los componentes técnicos de tu instalación de Omeka S, lo primero que querrás hacer es: añadir otros usuarios; crear plantillas de recursos, vocabularios y conjuntos de elementos; crear uno o más sitios; a continuación, añadir elementos y asignar esos recursos a tus sitios. Sigue leyendo el manual de usuario para obtener más información sobre estas partes de Omeka S.
+Una vez que hayas configurado correctamente todos los componentes técnicos de tu instalación de Omeka S, lo primero que querrás hacer es: añadir otros usuarios; crear plantillas de recursos, vocabularios y conjuntos de elementos; crear uno o más sitios; y, a continuación, añadir elementos y asignar esos recursos a tus sitios. Continúa leyendo el manual de usuario para obtener más información sobre estas partes de Omeka S.
 
 !!! nota
-  Si ya tienes una instalación de Omeka Classic u Omeka S, quizá te interese echar un vistazo a módulos como el [Importador de Omeka Classic](modules/omekaCimporter.md), el [Importador de elementos de Omeka S](modules/ositemimporter.md) o el [Módulo de importación CSV](modules/csvimport.md), que pueden ayudarte a copiar otros tipos de datos.
+  Si ya tienes una instalación de Omeka Classic o S, quizá te interese echar un vistazo a módulos como el [Importador de Omeka Classic](modules/omekaCimporter.md), el [Omeka S Item Importer](modules/ositemimporter.md) o el [módulo CSV Import](modules/csvimport.md), que pueden ayudarte a copiar otros tipos de datos.
 
 ## Actualización
 
@@ -134,18 +133,18 @@ En primer lugar, es posible que tengas que configurar la ruta de PHP si Omeka S 
     ],
 ```
 
-Introduce en el campo `phpcli_path` la ruta adecuada para tu sistema operativo. Por ejemplo, si utilizas un entorno MAMP, encontrarás las utilidades de PHP dentro de la carpeta de instalación de MAMP en `MAMP\bin\php\php74`.
+Introduce en `phpcli_path` la ruta adecuada para tu sistema operativo. Por ejemplo, si utilizas un entorno MAMP, encontrarás las utilidades de PHP dentro de la carpeta de instalación de MAMP en `MAMP\bin\php\php74`.
 
 En segundo lugar, debes configurar Omeka S para que utilice la utilidad de generación de miniaturas disponible en tu servidor local. Abre el archivo `local.config.php` y busca la siguiente sección:
 ```
     'service_manager' => [
  'aliases' => [
  'Omeka\File\Store' => 'Omeka\File\Store\Local',
-            'Omeka\File\Thumbnailer' => 'Omeka\File\Thumbnailer\ImageMagick',
- ],
+ 'Omeka\File\Thumbnailer' => 'Omeka\File\Thumbnailer\ImageMagick',
+        ],
     ],
 ```
-Modifica el valor de `Omeka\File\Thumbnailer` como se indica a continuación, en función de lo que esté disponible en tu sistema:
+Modifica el valor de `Omeka\File\Thumbnailer` como se indica a continuación, según lo que esté disponible en tu sistema:
 
 - Sustituye el generador de miniaturas predeterminado por `Omeka\File\Thumbnailer\Gd`.
 - Sustituye el generador de miniaturas predeterminado por `Omeka\File\Thumbnailer\Imagick` y habilita Imagick en el archivo `php.ini` de tu servidor a través de la interfaz de administración del servidor o directamente en el propio archivo.
